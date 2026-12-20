@@ -1,0 +1,14 @@
+{
+  "name": "murali-portfolio",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Portfolio website for Dr. Malijeddi Murali",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build-netlify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
