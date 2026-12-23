@@ -21,6 +21,7 @@ fs.mkdirSync(path.join(output, 'certificates'), { recursive: true });
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 fs.writeFileSync(path.join(output, 'index.html'), html.replaceAll('__SITE__', site.origin));
 fs.copyFileSync(path.join(root, 'portrait.jpg'), path.join(output, 'portrait.jpg'));
+fs.copyFileSync(path.join(root, 'creator-avatar.jpeg'), path.join(output, 'creator-avatar.jpeg'));
 
 for (const name of fs.readdirSync(certificates)) {
   if (/^[a-z0-9-]+\.png$/i.test(name)) {
