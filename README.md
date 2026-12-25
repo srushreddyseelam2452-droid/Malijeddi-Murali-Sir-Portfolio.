@@ -1,28 +1,20 @@
 # Dr. Malijeddi Murali Sir : Portfolio Website
 
+A personal academic and leadership portfolio website built as a gift for **Dr. Malijeddi Murali Sir**, Vice Principal of ACE Engineering College, Hyderabad. It highlights Sir's academic background, leadership journey, publications, and contact details.
 
-# Malijeddi Murali Sir Portfolio
-
-A personal portfolio website built for Malijeddi Murali sir to showcase his background, work, and contact details.
-
-**Live Site:** [malijeddimurali-portfolio.netlify.app](https://malijeddimurali-portfolio.netlify.app/)
+**Live Site:** https://malijeddimurali-portfolio.netlify.app/
 
 ## What's Inside
-- **About** – Brief intro and background
-- **Skills / Expertise** – Core areas he works in
-- **Projects / Work** – Highlighted work and achievements
-- **Contact** – Links and ways to reach out
+- **Hero & Overview** – Introduction and key academic highlights
+- **About & Timeline** – Background, experience, and career milestones
+- **Publications Ledger** – Expandable list of research work and publications
+- **Contact & Links** – Ways to reach out to Sir and connect on LinkedIn
 
-## Tech Used
-- [Add what you used, e.g., HTML, CSS, JavaScript / React / Tailwind]
+## Built With
+- HTML, CSS, JavaScript
 - Hosted on Netlify
 
 ## Running Locally
-If you want to run or edit this locally:
-
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
+git clone [https://github.com/srushreddyseelam2452-droid/](https://github.com/srushreddyseelam2452-droid/)<repo-name>.git
 cd <repo-name>
-# Open index.html in your browser, or run npm install && npm run dev if using a framework
-
-
