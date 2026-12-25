@@ -1,7 +1,7 @@
 # Dr. Malijeddi Murali Sir : Portfolio Website
 
 
-# Malijeddi Murali — Portfolio
+# Malijeddi Murali Sir Portfolio
 
 A personal portfolio website built for Malijeddi Murali to showcase his background, work, and contact details.
 
