@@ -1,6 +1,6 @@
 # Dr. Malijeddi Murali Sir : Portfolio Website
 
-A personal academic and leadership portfolio website built as a gift for **Dr. Malijeddi Murali Sir**, Vice Principal of ACE Engineering College, Hyderabad. It highlights Sir's academic background, leadership journey, publications, and contact details.
+A personal academic and leadership portfolio website built as a gift for **Dr. Malijeddi Murali Sir**, Dean Skill Development & Industry Integration (and Former In-Charge Principal and Vice-Principal) Hyderabad of ACE Engineering College. It highlights Sir's academic background, leadership journey, publications, and contact details.
 
 **Live Site:** https://malijeddimurali-portfolio.netlify.app/
 
