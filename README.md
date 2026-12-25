@@ -3,7 +3,7 @@
 
 # Malijeddi Murali Sir Portfolio
 
-A personal portfolio website built for Malijeddi Murali to showcase his background, work, and contact details.
+A personal portfolio website built for Malijeddi Murali sir to showcase his background, work, and contact details.
 
 **Live Site:** [malijeddimurali-portfolio.netlify.app](https://malijeddimurali-portfolio.netlify.app/)
 
